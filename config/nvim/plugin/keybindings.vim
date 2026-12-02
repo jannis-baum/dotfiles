@@ -3,8 +3,10 @@
 map <space> <leader>
 " close/suspend depending on si_vim
 if exists('$SIVIM_RESUME_SOURCE')
-    " write all, close all and suspend with <leader>z
-    nnoremap <leader>z <cmd>wa \| bufdo bw \| suspend<cr>
+    " write all, close all (run `bufdo` in `execute` because it runs
+    " everything after it for every buffer, i.e., multiple suspends without
+    " the `execute` wrapper) and suspend with <leader>z
+    nnoremap <leader>z <cmd>wa \| execute 'bufdo bw' \| suspend<cr>
     " close this buffer with <leader>x
     nnoremap <leader>x <cmd>bw<cr>
     " suspend with ctrl-u
