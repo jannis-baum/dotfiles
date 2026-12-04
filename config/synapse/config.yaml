@@ -96,6 +96,28 @@ modules:
           args:
             - -c
             - |
-              kitty-new-tab $HOME/.local/bin/viclip {{ userInfo }}
+              kitty-new-tab viclip {{ userInfo }}
               printf closePanel
       defaultSymbol: 􀉃
+  - /inline/claudetmp:
+      name: ""
+      trigger: "^cl (.*)"
+      suppressOthers: true
+      isSearchDisabled: false
+      reloadsOnChange: false
+      source:
+        program:
+          exec: zsh
+          args:
+            - -c
+            - |
+              echo '[{ "title": "Open Claude in temporary directory", "userInfo": "" }]'
+      sink:
+        program:
+          exec: zsh
+          args:
+            - -c
+            - |
+              kitty-new-tab claudetmp
+              printf closePanel
+      defaultSymbol: 􀆿

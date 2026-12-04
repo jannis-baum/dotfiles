@@ -184,15 +184,6 @@ function update-desktop-background() {
     open -g hammerspoon://update-desktop-backgrounds
 }
 
-function claudetemp() {
-    local tmp_dir="$(mktemp --directory)"
-    [[ $# -gt 0 ]] && cp $@ "$tmp_dir"
-    cd "$tmp_dir"
-    claude
-    cd -1
-    rm -r "$tmp_dir"
-}
-
 function tsv() {
     column -t -s $'\t' $@
 }

@@ -1,0 +1,9 @@
+#!/bin/zsh
+
+tmp_dir="$(mktemp --directory)"
+[[ $# -gt 0 ]] && cp $@ "$tmp_dir"
+
+cd "$tmp_dir"
+claude
+cd
+rm -r "$tmp_dir"
