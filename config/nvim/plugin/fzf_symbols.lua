@@ -18,6 +18,7 @@ local relevant_symbols = {
     'section',              -- LaTeX
     'subsection',           -- LaTeX
     'subsubsection',        -- LaTeX
+    'label_definition',     -- LaTeX
 }
 local blacklist_symbols = {
     'comment',               -- everything
