@@ -96,6 +96,6 @@ modules:
           args:
             - -c
             - |
-              viclip-tab {{ userInfo }}
+              kitty-new-tab $HOME/.local/bin/viclip {{ userInfo }}
               printf closePanel
       defaultSymbol: 􀉃
