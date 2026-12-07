@@ -1,5 +1,16 @@
 {
   "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "zsh \"$HOME/.claude/session-start-hook.zsh\""
+          }
+        ]
+      }
+    ],
     "Stop": [
       {
         "hooks": [
