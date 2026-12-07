@@ -90,6 +90,7 @@ require('mini.diff').setup({
         goto_next = 'm',
     }
 })
+vim.keymap.set('n', '<leader>gd', MiniDiff.toggle_overlay)
 
 local splitjoin = require('mini.splitjoin')
 splitjoin.setup({

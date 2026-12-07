@@ -14,7 +14,6 @@ vim.pack.add({
     { src = 'https://github.com/echasnovski/mini.notify', version = 'stable' },
     -- misc
     'https://github.com/neovim/nvim-lspconfig',
-    'https://github.com/tpope/vim-fugitive',
     'https://github.com/hat0uma/csvview.nvim',
     'https://github.com/nvim-treesitter/nvim-treesitter.git'
 })

@@ -178,8 +178,18 @@ vim:
     - set: [VertSplit, WinSeparator]
       fg: Gray2
       deco: bold
-    - set: [DiffAdd, DiffChange, DiffDelete, DiffText]
+    # diff backgrounds are String (old) and Statement (new) blended into
+    # Background, 15% for lines and 35% for changed words
+    - set: [DiffChange, DiffText]
       bg: Gray2
+    - set: [DiffDelete, MiniDiffOverDelete, MiniDiffOverContext]
+      bg: { dark: '#332220', light: '#edd5d3' }
+    - set: [MiniDiffOverChange]
+      bg: { dark: '#633a36', light: '#edb4af' }
+    - set: [DiffAdd, MiniDiffOverAdd, MiniDiffOverContextBuf]
+      bg: { dark: '#282e34', light: '#d2dfeb' }
+    - set: [MiniDiffOverChangeBuf]
+      bg: { dark: '#485664', light: '#adcae7' }
     - set: [NormalFloat]
       bg: Gray1
     - set: [Pmenu]
