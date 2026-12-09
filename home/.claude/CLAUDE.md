@@ -18,6 +18,4 @@
 ## Illustration
 
 - All your messages are rendered with a Markdown viewer with rich feature support, including things like images, HTML, math and even Graphviz and Mermaid diagrams. You can make use of this and are not restricted to what the terminal interface is able to render.
-- Whenever you explain something where a human would create a supporting sketch on a whiteboard you should also create a sketch by writing and referencing an SVG graphic. Use this to help support the brevity, clarity and simplicity of your explanations.
-  - The files for these SVGs should go into the top-level of your scratchpad with a descriptive name and be referenced in your Markdown reply as images with paths **relative to your scratchpad**, e.g. `![architecture sketch](architecture.svg)` for a file that is in `<your scratchpad>/architecture.svg`. 
-  - Always verify the SVG looks correct after generating it and iterate on it if necessary.
+- Whenever you explain something where a human would create a supporting sketch on a whiteboard you should also create a sketch by writing and referencing an SVG graphic. Use this to help support the brevity, clarity and simplicity of your explanations. Follow the `svg-sketch` skill for how.
