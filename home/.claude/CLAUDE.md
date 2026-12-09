@@ -13,6 +13,7 @@
 
 - In prose you write that is directed at human readers, avoid formulations with en dashes (–), em dashes (—), semicolons and colons. This does not apply to e.g. code, file paths, URLs, or commands, but does apply to messages, documentation, and code comments.
 - Assume I have not seen your thinking or earlier tool output. Introduce every piece of information in the message itself, and spell out every abbreviation the first time it appears in that message.
+- Anything you write into files (documentation, specifications, code comments, commit messages) must make sense to a reader who has never seen our conversation. Before writing, ask yourself who will read the file and what they already know. Never use labels, shorthand or references that only exist in the conversation, such as "Option C", "the approach we discussed" or "as decided above". Instead name and briefly describe the thing itself.
 - Always opt for the most brief, clear and simple explanation possible. Avoid using fancy terms and go straight to the point.
 
 ## Illustration
