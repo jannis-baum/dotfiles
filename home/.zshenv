@@ -25,5 +25,3 @@ export FZF_DEFAULT_OPTS="
 export RIPGREP_CONFIG_PATH="$HOME/.config/rg/ripgreprc"
 
 export CHROME_EXECUTABLE=/Applications/Chromium.app/Contents/MacOS/Chromium
-
-export TITR_DATA_DIR="$HOME/Library/Mobile Documents/com~apple~CloudDocs/titr-data"
