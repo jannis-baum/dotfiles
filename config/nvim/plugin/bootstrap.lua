@@ -8,7 +8,7 @@ vim.pack.add({
     'https://github.com/justinmk/vim-sneak',
     { src = 'https://github.com/echasnovski/mini.ai', version = 'stable' },
     { src = 'https://github.com/echasnovski/mini.surround', version = 'stable' },
-    { src = 'https://github.com/echasnovski/mini.operators', version = 'stable' },
+    { src = 'https://github.com/echasnovski/mini.operators', version = 'main' }, -- main because stable breaks on nvim 0.13 (removed CancelRedo symbol)
     { src = 'https://github.com/echasnovski/mini.diff', version = 'main' }, -- main to get virtual line wrapping
     -- ui
     { src = 'https://github.com/echasnovski/mini.notify', version = 'stable' },
