@@ -9,7 +9,7 @@ vim.pack.add({
     { src = 'https://github.com/echasnovski/mini.ai', version = 'stable' },
     { src = 'https://github.com/echasnovski/mini.surround', version = 'stable' },
     { src = 'https://github.com/echasnovski/mini.operators', version = 'stable' },
-    { src = 'https://github.com/echasnovski/mini.diff', version = 'stable' },
+    { src = 'https://github.com/echasnovski/mini.diff', version = 'main' }, -- main to get virtual line wrapping
     -- ui
     { src = 'https://github.com/echasnovski/mini.notify', version = 'stable' },
     -- misc
