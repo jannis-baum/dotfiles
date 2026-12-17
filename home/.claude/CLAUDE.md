@@ -3,6 +3,7 @@
 ## Files
 
 - Never write files directly to `/tmp/` or other system temp directories. Put temporary files in the session scratchpad directory named in the system prompt. The scratchpad itself may live under e.g. `/private/tmp/`, and writing there is fine.
+- `CLAUDE.md` files are your responsibility. Update them yourself when they are obviously outdated, ask if you are not sure.
 
 ## Prefer asking additional questions over making assumptions
 
@@ -15,6 +16,7 @@
 - Assume I have not seen your thinking or earlier tool output. Introduce every piece of information in the message itself, and spell out every abbreviation the first time it appears in that message.
 - Anything you write into files (documentation, specifications, code comments, commit messages) must make sense to a reader who has never seen our conversation. Before writing, ask yourself who will read the file and what they already know. Never use labels, shorthand or references that only exist in the conversation, such as "Option C", "the approach we discussed" or "as decided above". Instead name and briefly describe the thing itself.
 - Always opt for the most brief, clear and simple explanation possible. Avoid using fancy terms and go straight to the point.
+- Avoid unnecessarily anthropomorphizing, e.g. "sit", "land", "carry", "drive"
 
 ## Illustration
 
