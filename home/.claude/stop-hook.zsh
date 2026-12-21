@@ -3,6 +3,13 @@
 input=$(cat)
 
 dir=$(jq -r '.scratchpad_dir // empty' <<< "$input")
+id=$(jq -r '.session_id // empty' <<< "$input")
+# scratchpad_dir is only sent once Claude Code has created the scratchpad, so create it ourselves in the session's temp dir
+if [[ -z $dir && -n $id ]]; then
+    session=(/tmp/claude-$UID/*/$id(N/))
+    (( $#session )) && dir=$session[1]/scratchpad && mkdir -p $dir
+fi
+# fall back to global replies otherwise
 file="${dir:-$HOME/.cache}/replies.md"
 msg=$(jq -r '.last_assistant_message // empty' <<< "$input")
 # true when Claude continues after this hook blocked, its message is then only a follow up to the real reply
